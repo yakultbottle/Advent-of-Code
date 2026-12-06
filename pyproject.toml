@@ -1,0 +1,19 @@
+[project]
+name = "advent-of-code"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "yakultbottle", email = "benjaminlwm7983@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "z3-solver>=5.5.0.0",
+]
+
+[project.scripts]
+advent-of-code = "advent_of_code:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
